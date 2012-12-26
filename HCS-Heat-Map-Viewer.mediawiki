@@ -1,4 +1,0 @@
-The HCS Heat Map Viewer allows to display HCS (High Content Screening) data in a trellis of heat maps. This allows to quickly get the overview of a screening dataset and check it of systematic errors and consistency.
-
-=Input=
-=Views=
