@@ -1,4 +1,4 @@
-The Plate Heatmap Viewer allows to visualize an entire screen using heatmaps corresponding to the spacial arrangement of the [microtiter plate](http://en.wikipedia.org/wiki/Microtiter_plate microtiter)s. Furthermore the UI provides controls to quickly browse the readout parameter and work with overlays (e.g. layout, nominal values).
+The Plate Heatmap Viewer allows to visualize an entire screen using heatmaps corresponding to the spacial arrangement of the [microtiter plate](http://en.wikipedia.org/wiki/Microtiter_plate microtiter)s. Furthermore the UI provides controls to quickly browse the readout parameter and work with overlays (e.g. layout, nominal values). I allows access on the three different data levels (screen-plate-well), with corresponding levels of detail.
 
  |Content
 ---|---
@@ -11,7 +11,7 @@ The Plate Heatmap Viewer allows to visualize an entire screen using heatmaps cor
 
 <a name="Screen Viewer"/>
 ##Screen Viewer
-The Screen Viewer represents the main view. The menu provides beside the standard KNIME functionality also View controls and Trellis controls. The Trellis menu contains also view related functionality with the difference, that it concerns the plate matrix.
+The Screen Viewer represents the main view showing the first level (screen). The menu provides beside the standard KNIME functionality also View controls and Trellis controls. The Trellis menu contains also view related functionality with the difference, that it concerns the plate matrix.
 The toolbar allows to control the data input selection (readout, overlay and plate filtering). 
 
 [[https://raw.github.com/knime-mpicbg/HCS-Tools/master/resources/wiki/ScreenViewer.png]]
@@ -19,11 +19,14 @@ The toolbar allows to control the data input selection (readout, overlay and pla
 
 <a name="Plate Viewer"/>
 ##Plate Viewer
+The Plate Viewer represents the second data level (plate). A plate view is opened by right-clicking on the corresponding plate in the heatmap trellis (ScreenViewer).
+
+[[https://raw.github.com/knime-mpicbg/HCS-Tools/master/resources/wiki/PlateViewer.png]]
 
 
 <a name="Well Viewer"/>
 ##Well Viewer
-The Well views is the third and final level ind the (screen-plate-well) hierarchy. It gives a detailed view of the wells readouts and image data.
+The Well views is the third and final level ind the (screen-plate-well) hierarchy. The view can be opened for a particular well by right-clicking on it. It gives a detailed view of the wells readouts and image data.
 
 [[https://raw.github.com/knime-mpicbg/HCS-Tools/master/resources/wiki/WellViewer.png]]
 
