@@ -9,20 +9,26 @@ The Plate Heatmap Viewer allows to visualize an entire screen using heatmaps cor
 5|[Colormap Editing](#Colormap Editing)
 6|[Image Support](#Image Support)
 
-
+<a name="Screen Viewer"/>
 ##Screen Viewer
 The Screen Viewer represents the main view. The menu provides beside the standard KNIME functionality also View controls and Trellis controls. The Trellis menu contains also view related functionality with the difference, that it concerns the plate matrix.
 The toolbar allows to control the data input selection (readout, overlay and plate filtering). 
 
 [[https://raw.github.com/knime-mpicbg/HCS-Tools/master/resources/wiki/ScreenViewer.png]]
 
+
+<a name="Plate Viewer"/>
 ##Plate Viewer
 
+
+<a name="Well Viewer"/>
 ##Well Viewer
 The Well views is the third and final level ind the (screen-plate-well) hierarchy. It gives a detailed view of the wells readouts and image data.
 
 [[https://raw.github.com/knime-mpicbg/HCS-Tools/master/resources/wiki/WellViewer.png]]
 
+
+<a name="Mouse Functionality"/>
 ##Mouse Functionality
 ###Views
 The view of the next level is opened by right clicking the corresponding item. Right click on a plate, to open the Plate Viewer. Right click on a well to open the Well viewer.
@@ -32,6 +38,8 @@ In the Screen Viewer plates can be selected (including all wells). The plate Vie
 * drag selection (keep the left mouse button pressed to draw a selection rectangle)
 * the "Command Key" allows to keep/edit the previous selection
 
+
+<a name="Colormap Editing"/>
 ##Colormap Editing
 A key feature is the custom colormap support that also allows to work with reference populations. Say you want to gray out the part of the scale that is occupied by your negative control.
 If in the configuration dialog of the node you specified "Reference Groups" in the "Control" tab, you will see them in the Colormap Dialog. The blue square indicates mean +- 3 standard deviations. Then you can produce the popup-menu by a right click on a reference group and add thumbs to the colormap. Double-click on the thumb opens the color selection dialog.
@@ -39,6 +47,7 @@ If in the configuration dialog of the node you specified "Reference Groups" in t
 [[https://raw.github.com/knime-mpicbg/HCS-Tools/master/resources/wiki/ColorGradientDialog.png]]
 
 
+<a name="Image Support"/>
 ## Image Support
 The Plate Heatmap Viewer supports tables containing image data. All the images from one or more columns are displayed in the Well Viewer.
 KNIME supports PNG image cells but a more efficient and better integrated way of handling images can be found in the [Image Processing Extension](http://tech.knime.org/community/image-processing). So far the best performance is achieved by using the "Image File Linker" node.
