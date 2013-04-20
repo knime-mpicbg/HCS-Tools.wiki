@@ -44,7 +44,11 @@ In the Screen Viewer plates can be selected (including all wells). The plate Vie
 
 <a name="Colormap Editing"/>
 ##Colormap Editing
-A key feature is the custom colormap support that also allows to work with reference populations. Say you want to gray out the part of the scale that is occupied by your negative control.
+The basic functions are:
+* Adding a thumb: right click on the gradient slider.
+* Removing a thumb: right click on the gradient slider and drag it away.
+* Editing the color of a thumb: double click on the corresponding thumb. Choose the color in the dialog and press the OK-button.
+A key feature is that it also allows to work with reference populations. Say you want to gray out the part of the scale that is occupied by your negative control.
 If in the configuration dialog of the node you specified "Reference Groups" in the "Control" tab, you will see them in the Colormap Dialog. The blue square indicates mean +- 3 standard deviations. Then you can produce the popup-menu by a right click on a reference group and add thumbs to the colormap. Double-click on the thumb opens the color selection dialog.
 
 [[https://raw.github.com/knime-mpicbg/HCS-Tools/master/resources/wiki/ColorGradientDialog.png]]
