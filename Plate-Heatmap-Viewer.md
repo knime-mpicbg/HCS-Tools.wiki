@@ -14,8 +14,7 @@ The Plate Heatmap Viewer allows to visualize an entire screen using heatmaps cor
 The Screen Viewer represents the main view showing the first level (screen). The menu provides beside the standard KNIME functionality also View controls and Trellis controls. The Trellis menu contains also view related functionality with the difference, that it concerns the plate matrix.
 The toolbar allows to control the data input selection (readout, overlay and plate filtering). 
 
-[[https://raw.github.com/knime-mpicbg/HCS-Tools/master/resources/wiki/ScreenViewer.png]]
-
+[[https://raw.githubusercontent.com/knime-mpicbg/HCS-Tools/develop/de.mpicbg.knime.hcs.base/resources/wiki/ScreenViewer.png]]
 
 <a name="Plate Viewer"/>
 ##Plate Viewer
