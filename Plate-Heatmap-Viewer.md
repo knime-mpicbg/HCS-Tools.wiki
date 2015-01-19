@@ -20,14 +20,14 @@ The toolbar allows to control the data input selection (readout, overlay and pla
 ##Plate Viewer
 The Plate Viewer represents the second data level (plate). A plate view is opened by right-clicking on the corresponding plate in the heatmap trellis (ScreenViewer).
 
-[[https://raw.github.com/knime-mpicbg/HCS-Tools/master/resources/wiki/PlateViewer.png]]
+[[https://raw.githubusercontent.com/knime-mpicbg/HCS-Tools/master/de.mpicbg.knime.hcs.base/resources/wiki/PlateViewer.png]]
 
 
 <a name="Well Viewer"/>
 ##Well Viewer
 The Well views is the third and final level ind the (screen-plate-well) hierarchy. The view can be opened for a particular well by right-clicking on it. It gives a detailed view of the wells readouts and image data.
 
-[[https://raw.github.com/knime-mpicbg/HCS-Tools/master/resources/wiki/WellViewer.png]]
+[[https://raw.githubusercontent.com/knime-mpicbg/HCS-Tools/master/de.mpicbg.knime.hcs.base/resources/wiki/WellViewer.png]]
 
 
 <a name="Mouse Functionality"/>
@@ -51,7 +51,7 @@ The basic functions are:
 A key feature is that it also allows to work with reference populations. Say you want to gray out the part of the scale that is occupied by your negative control.
 If in the configuration dialog of the node you specified "Reference Groups" in the "Control" tab, you will see them in the Colormap Dialog. The blue square indicates mean +- 3 standard deviations. Then you can produce the popup-menu by a right click on a reference group and add thumbs to the colormap. Double-click on the thumb opens the color selection dialog.
 
-[[https://raw.github.com/knime-mpicbg/HCS-Tools/master/resources/wiki/ColorGradientDialog.png]]
+[[https://raw.githubusercontent.com/knime-mpicbg/HCS-Tools/master/de.mpicbg.knime.hcs.base/resources/wiki/ColorGradientDialog.png]]
 
 
 <a name="Image Support"/>
