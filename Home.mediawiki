@@ -19,7 +19,7 @@ The HCS Tools are released under the GNU General Public License, Version 3 (incl
 
 <br>Feel welcome to contact us if you want to contribute to this project, have suggestions, found bugs, or want to tell us about your vision about screen mining software
 
-== Citations and Aknowledgements ==
+= Citations and Aknowledgements =
 
 Please acknowledge or cite this website if you have used this KNIME extension in your work and found it helpful:
 
@@ -30,7 +30,7 @@ If you want to mention our institution use this:
   High-Throughput Technology Development Studio (TDS)
   Max Planck Institute of Molecular Cell Biology and Genetics (MPI-CBG)
 
-We have published a [http://link.springer.com/protocol/10.1007%2F978-1-62703-311-4_8# book chapter] on open source software tools for high-content screening, where we introduced the Scripting Integration and HCS-Tools for KNIME. Feel free to add this as a citation. Here is the citation in BibTeX format:
+We have published a book chapter ([http://link.springer.com/protocol/10.1007%2F978-1-62703-311-4_8# Springer], [http://www.ncbi.nlm.nih.gov/pubmed/23436409 PubMed]) on open source software tools for high-content screening, where we introduced the Scripting Integration and HCS-Tools for KNIME. Feel free to add this as a citation. Here is the citation in BibTeX format:
 <blockquote>
   @incollection{
   year={2013},
