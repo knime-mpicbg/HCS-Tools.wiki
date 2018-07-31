@@ -15,7 +15,7 @@ The latest version the HCS Tools is available from the Knime community repositor
 
 = License and Support  =
 
-The HCS Tools are released under the BSD 3-Clause License. 
+The HCS Tools are released under the 3-clause BSD License. 
 
 Feel welcome to contact us if you want to contribute to this project, have suggestions, found bugs, or want to tell us about your vision about screen mining software.
 
