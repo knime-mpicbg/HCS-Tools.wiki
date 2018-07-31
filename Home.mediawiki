@@ -3,7 +3,7 @@
 <br>Analyzing high-throughput experiments often requires computer programming skills that are beyond the range of most biologists. Knime makes it easier to mine such data, but lacks common methods necessary for screen mining. Thus, we’ve implemented a set of Knime nodes called HCS Tools. It includes readers for various microscopes, quality controls metrics, all common plate normalization methods, library annotation tools, as well as barcode and plate layout utilities. Finally there is a very powerful [[plate heatmap viewer|Plate-Heatmap-Viewer]] to quickly get an overview of your screen.
 Together with a rich set of R templates for visualization and modeling, these tools provide a powerful solution for mining screening data that is easy to use, but flexible enough to cope with various types of assays.
 
-[[https://raw.github.com/knime-mpicbg/HCS-Tools/master/resources/wiki/HCSTools_node_repository.png]]
+[[https://raw.githubusercontent.com/knime-mpicbg/HCS-Tools/develop/de.mpicbg.knime.hcs.base/resources/wiki/HCSTools_node_repository.png]]
 
 <br>
 = Installation  =
@@ -15,9 +15,9 @@ The latest version the HCS Tools is available from the Knime community repositor
 
 = License and Support  =
 
-The HCS Tools are released under the GNU General Public License, Version 3 (including certain additional permissions according to Sec. 7 of the GPL Ver. 3).<br>Source code/SCM access is available/granted on request. 
+The HCS Tools are released under the BSD 3-Clause License. 
 
-<br>Feel welcome to contact us if you want to contribute to this project, have suggestions, found bugs, or want to tell us about your vision about screen mining software
+Feel welcome to contact us if you want to contribute to this project, have suggestions, found bugs, or want to tell us about your vision about screen mining software.
 
 = Citations and Aknowledgements =
 
@@ -31,7 +31,7 @@ If you want to mention our institution use this:
   Max Planck Institute of Molecular Cell Biology and Genetics (MPI-CBG)
 
 We have published a book chapter ([http://link.springer.com/protocol/10.1007%2F978-1-62703-311-4_8# Springer], [http://www.ncbi.nlm.nih.gov/pubmed/23436409 PubMed]) on open source software tools for high-content screening, where we introduced the Scripting Integration and HCS-Tools for KNIME. Feel free to add this as a citation. Here is the citation in BibTeX format:
-<blockquote>
+
   @incollection{
   year={2013},
   isbn={978-1-62703-310-7},
@@ -48,4 +48,3 @@ We have published a book chapter ([http://link.springer.com/protocol/10.1007%2F9
   pages={105-122},
   language={English}
   }
-</blockquote> 
