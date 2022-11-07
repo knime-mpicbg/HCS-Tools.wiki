@@ -5,17 +5,17 @@ The Plate Heatmap Viewer allows to visualize an entire screen using heatmaps cor
 The Screen Viewer represents the main view showing the first level (screen). The menu provides beside the standard KNIME functionality also View controls and Trellis controls. The Trellis menu contains also view related functionality with the difference, that it concerns the plate matrix.
 The toolbar allows to control the data input selection (readout, overlay and plate filtering). 
 
-[[https://raw.githubusercontent.com/knime-mpicbg/HCS-Tools/develop/de.mpicbg.knime.hcs.base/resources/wiki/ScreenViewer.png]]
+[[/images/ScreenViewer.png]]
 
 # Plate Viewer
 The Plate Viewer represents the second data level (plate). A plate view is opened by right-clicking on the corresponding plate in the heatmap trellis (ScreenViewer).
 
-[[https://raw.githubusercontent.com/knime-mpicbg/HCS-Tools/develop/de.mpicbg.knime.hcs.base/resources/wiki/PlateViewer.png]]
+[[/images/PlateViewer.png]]
 
 # Well Viewer
 The Well views is the third and final level ind the (screen-plate-well) hierarchy. The view can be opened for a particular well by right-clicking on it. It gives a detailed view of the wells readouts and image data.
 
-[[https://raw.githubusercontent.com/knime-mpicbg/HCS-Tools/develop/de.mpicbg.knime.hcs.base/resources/wiki/WellViewer.png]]
+[[/images/WellViewer.png]]
 
 # Mouse Functionality
 For quick data navigation the mouse has a lot of contextual functionality. 
@@ -36,7 +36,7 @@ The basic functions are:
 A key feature is that it also allows to work with reference populations. Say you want to gray out the part of the scale that is occupied by your negative control.
 If in the configuration dialog of the node you specified "Reference Groups" in the "Control" tab, you will see them in the Colormap Dialog. The blue square indicates mean +- 3 standard deviations. Then you can produce the popup-menu by a right click on a reference group and add thumbs to the colormap. Double-click on the thumb opens the color selection dialog.
 
-[[https://raw.githubusercontent.com/knime-mpicbg/HCS-Tools/develop/de.mpicbg.knime.hcs.base/resources/wiki/ColorGradientDialog.png]]
+[[/images/ColorGradientDialog.png]]
 
 ## Image Support
 The Plate Heatmap Viewer supports tables containing image data. All the images from one or more columns are displayed in the Well Viewer.
