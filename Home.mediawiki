@@ -3,14 +3,14 @@
 <br>Analyzing high-throughput experiments often requires computer programming skills that are beyond the range of most biologists. Knime makes it easier to mine such data, but lacks common methods necessary for screen mining. Thus, we’ve implemented a set of Knime nodes called HCS Tools. It includes readers for various microscopes, quality controls metrics, all common plate normalization methods, library annotation tools, as well as barcode and plate layout utilities. Finally there is a very powerful [[plate heatmap viewer|Plate-Heatmap-Viewer]] to quickly get an overview of your screen.
 Together with a rich set of R templates for visualization and modeling, these tools provide a powerful solution for mining screening data that is easy to use, but flexible enough to cope with various types of assays.
 
-[[https://raw.githubusercontent.com/knime-mpicbg/HCS-Tools/develop/de.mpicbg.knime.hcs.base/resources/wiki/HCSTools_node_repository.png]]
+[[/images/HCSTools_node_repository.png]]
 
 <br>
 = Installation  =
 
 The latest version the HCS Tools is available from the Knime community repository. To install them, just add the community update site url to Knime and select the scripting extensions from the list.
 
-[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Screenmining-workflow.png]]
+[[/images/Screenmining-workflow.png]]
 <br>
 
 = License and Support  =
