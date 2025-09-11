@@ -10,6 +10,8 @@ Examples: E01, c7, AE12
         		
 Two new columns will be created containing the plate row identifier and plate column identifier respectively.
 
+_DEV: Well pattern to match `([a-zA-Z]{1,2})(\\d{1,2})`_
+
 # Ports
 
 * **Input table:** Table with column containing well position to split
