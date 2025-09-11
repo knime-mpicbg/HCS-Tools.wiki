@@ -27,7 +27,7 @@ _DEV: The first string column matching `.*[Ww]ell.*` will be preselected, the fi
   * **Keep row letter:** Returns the row index as letter
   * (Default) **Convert row letter to number:** Return the row index as number
 * **Output columns** New columns may get default names or custom names may be set
-  * (Default) **Keep default:** Output columns will be named 'plateRow' and 'plateColumn' respectively.  
+  * (Default) **Keep default:** Output columns will be named 'plateRow' and 'plateColumn' respectively  
 _DEV: If column names already present, new columns will get typical KNIME suffix like `(#1)`_
   * **Rename:** Give custom names to outputput columns
     * (Optional) **Column name (plate row index)** Choose a name for the column containing the plate row identifier
@@ -38,3 +38,7 @@ _DEV: If column names already present, new columns will get typical KNIME suffix
 * **Cell content does not match well pattern:** see [Open Questions](#Open_Questions)
 
 # Open Questions
+
+* **Cell content does not match well pattern:**  
+  1.  do we want an option 'fail on error' which (if selected) makes the node fail?
+  2. if not failing it would be nice to create a warning summary reporting on failing content. output would then be missing values. At the moment this is not possible.
