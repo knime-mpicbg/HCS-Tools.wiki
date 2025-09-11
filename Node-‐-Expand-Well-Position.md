@@ -1,0 +1,34 @@
+# Description
+
+This node expects a string input column containing well positions. Expected well position format:
+   
+* row position may be one or two letters
+* column position may be one or two numbers
+* supports plate formats up to 1536 well plates
+        		
+Examples: E01, c7, AE12    
+        		
+Two new columns will be created containing the plate row identifier and plate column identifier respectively.
+
+# Ports
+
+* **Input table:** Table with column containing well position to split
+* **Output table:** Table with additional columns of plate row and plate column identifier
+
+# Options
+
+* **Well Position:** Choose the column containing the well position to split
+* **Delete source column:** If checked, the well position column will be removed from the table
+* **Position of output columns:** New columns can be either appended to the end of the table or inserted after the well position column (default)
+  * **End of the table:** Appends the new columns
+  * **Behind well position column:** New columns will be placed next to the well position column
+* **Conversion settings (plate row index):** If unchecked, the row index will be numeric
+  * **Keep row letter:** Returns the row index as letter
+  * **Convert row letter to number:** Return the row index as number
+* **Output columns** New columns may get default names or custom names may be set
+  * **Keep default:** Output columns will be named 'plateRow' and 'plateColumn' respectively
+  * **Rename:** Give custom names to outputput columns
+    * (Optional) **Column name (plate row index)** Choose a name for the column containing the plate row identifier
+    * (Optional) **Column name (plate column index)** Choose a name for the column containing the plate column identifier
+
+
