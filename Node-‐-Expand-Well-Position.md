@@ -39,7 +39,7 @@ _DEV: If column names already present, new columns will get typical KNIME suffix
 * **Missing Value Handling:** will result in missing values (no warning)
 * **Cell content does not match well pattern:** see [Open Questions](#Open_Questions)
 
-# Open Questions
+# Open Questions / Issues
 
 * **Cell content does not match well pattern:**  
   1.  do we want an option 'fail on error' which (if selected) makes the node fail?
