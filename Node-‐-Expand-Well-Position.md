@@ -33,4 +33,8 @@ _DEV: If column names already present, new columns will get typical KNIME suffix
     * (Optional) **Column name (plate row index)** Choose a name for the column containing the plate row identifier
     * (Optional) **Column name (plate column index)** Choose a name for the column containing the plate column identifier
 
+# Execute
+* **Missing Value Handling:** will result in missing values (no warning)
+* **Cell content does not match well pattern:** see [Open Questions](#Open_Questions)
 
+# Open Questions
