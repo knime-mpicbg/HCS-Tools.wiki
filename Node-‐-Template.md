@@ -1,5 +1,6 @@
 * this template is not complete but should give an idea how to structure a node desription page
-* general note: we need to try to follow the design of KNIME nodes (naming conventions etc.) 
+* general note: we need to try to follow the design of KNIME nodes (naming conventions etc.)  
+list of KNIME nodes with new UI (2025-09): /Volumes/tds/software+tools/Knime/Development/development_material/AJ_dev/_temp_newUINodes.csv
 
 _DEV: {comment relevant only for implementation not for documentation_
 
