@@ -18,7 +18,7 @@ _DEV: Well pattern to match `([a-zA-Z]{1,2})(\\d{1,2})`_
 
 # Category
 
-/community/hcstools/util
+`/community/hcstools/util`
 
 # Ports
 
