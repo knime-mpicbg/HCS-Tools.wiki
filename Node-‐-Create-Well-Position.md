@@ -3,7 +3,7 @@
 * general note: we need to try to follow the design of KNIME nodes (naming conventions etc.)  
 list of KNIME nodes with new UI (2025-09): /Volumes/tds/software+tools/Knime/Development/development_material/AJ_dev/_temp_newUINodes.csv
 
-_DEV: {comment relevant only for implementation not for documentation_
+_DEV: {comment relevant only for implementation not for documentation}_
 
 # Description
 
@@ -34,9 +34,9 @@ This node supports well plates up to 1536 wells.
 # Options
 
 * **Plate row:** string or numeric column  
-_DEV: should preselect `plateRow` or something with `row` if available
+_DEV: should preselect `plateRow` or something with `row` if available_
 * **Plate column:** numeric column  
-_DEV: should preselect `plateColumn` or something with `column` if available
+_DEV: should preselect `plateColumn` or something with `column` if available_
 * **Name of the well position column:** Column name of the result column containing the well position  
 (Default: `Well Position`)
 * **Position of output column:** New column can be either appended to the end of the table or inserted after the plate row/ plate columns position columns (default)
