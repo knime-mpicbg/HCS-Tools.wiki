@@ -12,7 +12,7 @@ _DEV: {comment relevant only for implementation not for documentation_
 
 # Category
 
-/community/hcstools/{category path}
+`/community/hcstools/{category path}`
 
 # Ports
 
