@@ -12,7 +12,7 @@ Two new columns will be created containing the plate row identifier and plate co
 
 _DEV: Well pattern to match `([a-zA-Z]{1,2})(\\d{1,2})`_
 
-# Icon
+# Icon (needs clarification)
 
 ![icon](https://github.com/knime-mpicbg/HCS-Tools/blob/hcstools_to_modern_ui/de.mpicbg.knime.hcs.base/src/de/mpicbg/knime/hcs/base/nodes/layout/ConvertPlateRows.png)
 Comment: this is link to old icon
@@ -58,3 +58,4 @@ _DEV: If column names already present, new columns will get typical KNIME suffix
 * **Category**  
  AJ:  ~~I don't like the category `util`.~~ (sorry, it is already `Utilities`) Shall we still rename it? 
   * MS: totally agree
+  * AJ: proposal: 'Plate Layout'
