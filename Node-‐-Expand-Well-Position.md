@@ -14,7 +14,8 @@ _DEV: Well pattern to match `([a-zA-Z]{1,2})(\\d{1,2})`_
 
 # Icon
 
-![icon](https://github.com/knime-mpicbg/HCS-Tools/blob/hcstools_to_modern_ui/de.mpicbg.knime.hcs2.base/src/de/mpicbg/knime/hcs2/base/node/layout/expandwellposition/ExpandWellPosition.png)
+![icon](https://github.com/knime-mpicbg/HCS-Tools/blob/hcstools_to_modern_ui/de.mpicbg.knime.hcs.base/src/de/mpicbg/knime/hcs/base/nodes/layout/ConvertPlateRows.png)
+Comment: this is link to old icon
 
 # Category
 
