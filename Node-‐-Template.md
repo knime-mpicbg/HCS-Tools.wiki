@@ -6,6 +6,14 @@ _DEV: {comment relevant only for implementation not for documentation_
 
 {node description} 
 
+# Icon
+
+![icon]({link to icon})
+
+# Category
+
+/community/hcstools/{category path}
+
 # Ports
 
 * **Input table:** {description of input table}
