@@ -12,6 +12,10 @@ Two new columns will be created containing the plate row identifier and plate co
 
 _DEV: Well pattern to match `([a-zA-Z]{1,2})(\\d{1,2})`_
 
+# Icon
+
+![icon](https://github.com/knime-mpicbg/HCS-Tools/blob/hcstools_to_modern_ui/de.mpicbg.knime.hcs2.base/src/de/mpicbg/knime/hcs2/base/node/layout/expandwellposition/ExpandWellPosition.png)
+
 # Ports
 
 * **Input table:** Table with column containing well position to split
