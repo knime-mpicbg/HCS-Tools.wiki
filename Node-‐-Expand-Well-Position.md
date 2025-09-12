@@ -51,6 +51,9 @@ _DEV: If column names already present, new columns will get typical KNIME suffix
 
 * **Cell content does not match well pattern:**  
   1. AJ: do we want an option 'fail on error' which (if selected) makes the node fail?
+  * MS: fine with that, but if too complex, without is fine as well. Default is 'fail on error', then upon failing, this can be set to 'false'
   2. AJ: if not failing it would be nice to create a warning summary reporting on failing content. output would then be missing values. At the moment this is not possible.
+  * MS: agree, but id not possible for now we have to live with that
 * **Category**  
 AJ: I don't like the category `util`. Shall we rename it? (at least to `Utilities`)
+  * MS: totally agree
