@@ -29,15 +29,21 @@ This node supports well plates up to 1536 wells.
 # Ports
 
 * **Input table:** Table with plate row and plate column information 
-* **Output table:** Input table with 'Well Position' column appended
+* **Output table:** Input table with additional 'Well Position' column
 
 # Options
 
-* **{Choice Option}:** {description of this option}
-  * **{Choice 1}:** {description of this option}
-  * (Default) **{Choice 2}:** {description of this option}
-* **{Enable advanced option}:** {description of this option}
-  * (Optional) **{Option}** {description of this option}
+* **Plate row:** string or numeric column  
+_DEV: should preselect `plateRow` or something with `row` if available
+* **Plate column:** numeric column  
+_DEV: should preselect `plateColumn` or something with `column` if available
+* **Name of the well position column:** Column name of the result column containing the well position  
+(Default: `Well Position`)
+* **Position of output column:** New column can be either appended to the end of the table or inserted after the plate row/ plate columns position columns (default)
+  * **End of the table:** Appends the new column
+  * (Default) **Behind plate row / plate column position columns:** New column will be placed next to the plate row / plate column position columns
+* **Use sortable format:** If checked, well position will become alphabetical sortable like A01, A02, A13
+* **Delete source columns:** If checked, the plate row / plate column position columns will be removed from the table
 
 # Execute
 * **Missing Value Handling:** {description}
