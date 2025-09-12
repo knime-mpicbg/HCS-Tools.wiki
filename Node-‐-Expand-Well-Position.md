@@ -18,7 +18,7 @@ _DEV: Well pattern to match `([a-zA-Z]{1,2})(\\d{1,2})`_
 
 # Category
 
-`/community/hcstools/util`
+`/HCS Tools/Utilities`
 
 # Ports
 
@@ -55,5 +55,5 @@ _DEV: If column names already present, new columns will get typical KNIME suffix
   2. AJ: if not failing it would be nice to create a warning summary reporting on failing content. output would then be missing values. At the moment this is not possible.
   * MS: agree, but id not possible for now we have to live with that
 * **Category**  
-AJ: I don't like the category `util`. Shall we rename it? (at least to `Utilities`)
+ AJ:  ~~I don't like the category `util`.~~ (sorry, it is already `Utilities`) Shall we still rename it? 
   * MS: totally agree
