@@ -17,9 +17,9 @@ _DEV: Well pattern to match `([a-zA-Z]{1,2})(\\d{1,2})`_
 ![icon](https://github.com/knime-mpicbg/HCS-Tools/blob/hcstools_to_modern_ui/de.mpicbg.knime.hcs.base/src/de/mpicbg/knime/hcs/base/nodes/layout/ConvertPlateRows.png)
 Comment: this is link to old icon
 
-# Category
+# Category (proposal, needs clarification)
 
-`/HCS Tools/Utilities`
+`/HCS Tools/Plate Layout`
 
 # Ports
 
