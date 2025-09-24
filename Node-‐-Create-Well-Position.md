@@ -50,5 +50,5 @@ _DEV: should preselect `plateColumn` or something with `column` if available_
 
 # Open Questions / Issues
 
-* **{Question}**  
-  {description}
+* **data type of plateColumn (plateRow in case of numeric)**  
+  only integer?
