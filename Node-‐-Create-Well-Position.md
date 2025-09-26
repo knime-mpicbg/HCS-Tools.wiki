@@ -50,9 +50,16 @@ _DEV: numeric; should preselect `plateColumn` or something with `column` if avai
 * **Delete source columns:** If checked, the plate row / plate column position columns will be removed from the table (default?)
 
 # Execute
-* **Missing Value Handling:** {description}
+* **Missing Value Handling:** will result in missing values (no warning)
+* **Plate row or plate column identifier are not valid:** will result in missing values, though it would be nice to get a warning. (not possible for now)
+_DEV: not valid: NAN / Infinite / double not representing an integer / not representing a valid position in a 1536 plate format_
 
 # Open Questions / Issues
 
 * **data type of plateColumn (plateRow in case of numeric)**  
   only integer?
+* **sortable format:**
+  * Note: resulting wel position can only become sortable if the domain information is available!
+  * sortable means 
+    * leading space **only if** A-Z exceeded
+    * **always** leading 0 for plate column 1-9
