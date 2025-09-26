@@ -7,15 +7,19 @@ _DEV: {comment relevant only for implementation not for documentation}_
 
 # Description
 
-The node creates a new string column with the well position, given two input columns with the plate row (numeric or alphabetic) and plate column (numeric) information. 
+Creates a well position based on tow input columns providing identifiers for plate row and plate column
 
-| plateRow  | plateColumn | Well Position | 
-| ----- | -------- | -------|
-| 1 | 1 | A1|
-| 27 | 27 | AA27 |
-| a | 1 | A1 |
+*   row position may be numeric or up to two letters
+*   column position has to be numeric
+*   supports plate formats up to 1536 well plates
 
-This node supports well plates up to 1536 wells.
+Examples:
+
+| plateRow (input) | plateColumn (input) | Well Position (output) |
+| --- | --- | --- |
+| 1   | 1   | A1  |
+| 27  | 27  | AA27 |
+| a   | 1   | A1  |
  
 
 # Icon
@@ -24,20 +28,20 @@ This node supports well plates up to 1536 wells.
 
 # Category
 
-`HCS Tools/Utilities`
+`HCS Tools/Plate Layout`
 
 # Ports
 
-* **Input table:** Table with plate row and plate column information 
-* **Output table:** Input table with additional 'Well Position' column
+* **Input table:** Table with columns containing plate row and plate column identifier 
+* **Output table:** Table with additional column containing the well position
 
 # Options
 
-* **Plate row:** string or numeric column  
-_DEV: should preselect `plateRow` or something with `row` if available_
-* **Plate column:** numeric column  
-_DEV: should preselect `plateColumn` or something with `column` if available_
-* **Name of the well position column:** Column name of the result column containing the well position  
+* **Plate Row Identifier:** Choose the column containing the plate row indentifier  
+_DEV: numeric or String; should preselect `plateRow` or something with `row` if available_
+* **Plate Column Identifier:** Choose the column containing the plate column indentifier  
+_DEV: numeric; should preselect `plateColumn` or something with `column` if available_
+* **Output column name:** Choose a name for the output column containing the well position  
 (Default: `Well Position`)
 * **Position of output column:** New column can be either appended to the end of the table or inserted after the plate row/ plate columns position columns (default)
   * **End of the table:** Appends the new column
