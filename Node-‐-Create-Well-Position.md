@@ -1,6 +1,6 @@
 # Description
 
-Creates a well position based on tow input columns providing identifiers for plate row and plate column
+Creates a well position based on two input columns providing identifiers for plate row and plate column
 
 *   row position may be numeric or up to two letters
 *   column position has to be numeric
