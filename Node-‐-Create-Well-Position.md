@@ -1,10 +1,3 @@
-# NOTE: Under active documentation!
-
-* general note: we need to try to follow the design of KNIME nodes (naming conventions etc.)  
-list of KNIME nodes with new UI (2025-09): /Volumes/tds/software+tools/Knime/Development/development_material/AJ_dev/_temp_newUINodes.csv
-
-_DEV: {comment relevant only for implementation not for documentation}_
-
 # Description
 
 Creates a well position based on tow input columns providing identifiers for plate row and plate column
