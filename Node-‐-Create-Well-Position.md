@@ -37,8 +37,8 @@ _DEV: numeric; should preselect `plateColumn` or something with `column` if avai
 * **Output column name:** Choose a name for the output column containing the well position  
 (Default: `Well Position`)
 * **Position of output column:** New column can be either appended to the end of the table or inserted after the plate row/ plate columns position columns (default)
-  * **End of the table:** Appends the new column
-  * (Default) **Behind plate row / plate column position columns:** New column will be placed next to the plate row / plate column position columns
+  * (Default) **End of the table:** Appends the new column
+  * **Behind plate row / plate column position columns:** New column will be placed next to the plate row / plate column position columns
 * **Use sortable format:** If checked, well position will become alphabetical sortable like A01, A02, A13 (default?)
 * **Delete source columns:** If checked, the plate row / plate column position columns will be removed from the table (default?)
 
