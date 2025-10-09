@@ -17,7 +17,7 @@ Examples:
 
 # Icon
 
-![icon]({https://github.com/knime-mpicbg/HCS-Tools/blob/hcstools_to_modern_ui/de.mpicbg.knime.hcs2.base/src/de/mpicbg/knime/hcs2/base/node/layout/createwellposition/CreateWellPosition.png})
+![icon](https://github.com/knime-mpicbg/HCS-Tools/blob/hcstools_to_modern_ui/de.mpicbg.knime.hcs2.base/src/de/mpicbg/knime/hcs2/base/node/layout/createwellposition/CreateWellPosition.png)
 
 # Category
 
