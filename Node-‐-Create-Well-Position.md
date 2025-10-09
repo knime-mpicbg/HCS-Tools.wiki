@@ -17,11 +17,11 @@ Examples:
 
 # Icon
 
-![icon]({link to icon})
+![icon]({https://github.com/knime-mpicbg/HCS-Tools/blob/hcstools_to_modern_ui/de.mpicbg.knime.hcs2.base/src/de/mpicbg/knime/hcs2/base/node/layout/createwellposition/CreateWellPosition.png})
 
 # Category
 
-`HCS Tools/Plate Layout`
+`Community Nodes > HCS-Tools > Manipulation > Column > Split & Combine`
 
 # Ports
 
