@@ -40,10 +40,10 @@ _DEV: numeric or String; should preselect `plateRow` or something with `row` if 
 
 ## Advanced
 
-* **Column Mode:** Converted values will
-  * **`Replace`** (Default): replace the input column values (column data type will change)
-  * **`Append`:** be appended as a new column
-* **Output Column Name:** Only available if column mode is `Append`. Name of the created output column.
+* **Output Mode:** Node output can either replace the input column or a new column is appended
+  * (Default)**`Replace`:** Replace the input columns with node output (column data type will change)
+  * **`Append`:** Append a new column with node output
+* **Output Column Name:** Name of the created output column. Only available if output mode is `Append`.
 
 
 # Execute
