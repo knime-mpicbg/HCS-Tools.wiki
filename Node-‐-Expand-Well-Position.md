@@ -29,19 +29,22 @@ _DEV: Well pattern to match `([a-zA-Z]{1,2})(\\d{1,2})`_
 
 * **Well Position:** Choose the column containing the well position to split  
 _DEV: The first string column matching `.*[Ww]ell.*` will be preselected, the first string column otherwise_
-* **Delete source column:** If checked, the well position column will be removed from the table
-* **Position of output columns:** New columns can be either appended to the end of the table or inserted after the well position column (default)
-  * (Default) **End of the table:** Appends the new columns
-  * **Behind well position column:** New columns will be placed next to the well position column
 * **Conversion settings (plate row index):** If unchecked, the row index will be numeric
   * **Keep row letter:** Returns the row index as letter
   * (Default) **Convert row letter to number:** Return the row index as number
+
+## Advanced
+
+* **Position of output columns:** New columns can be either appended to the end of the table or inserted after the well position column
+  * (Default) **End of the table:** Appends the new columns
+  * **Behind well position column:** New columns will be placed next to the well position column
 * **Output columns** New columns may get default names or custom names may be set
   * (Default) **Keep default:** Output columns will be named 'plateRow' and 'plateColumn' respectively  
 _DEV: If column names already present, new columns will get typical KNIME suffix like `(#1)`_
   * **Rename:** Give custom names to output columns
     * (Optional) **Column name (plate row index)** Choose a name for the column containing the plate row identifier
     * (Optional) **Column name (plate column index)** Choose a name for the column containing the plate column identifier
+* **Delete source column:** If checked, the well position column will be removed from the table
 
 # Execute
 * **Missing Value Handling:** will result in missing values (no warning)
