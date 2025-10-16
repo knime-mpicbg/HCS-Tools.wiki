@@ -26,6 +26,9 @@ _DEV: {comment relevant only for implementation not for documentation_
 * **{Choice Option}:** {description of this option}
   * **{Choice 1}:** {description of this option}
   * (Default) **{Choice 2}:** {description of this option}
+
+## Advanced
+
 * **{Enable advanced option}:** {description of this option}
   * (Optional) **{Option}** {description of this option}
 
