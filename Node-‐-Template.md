@@ -14,7 +14,7 @@ _DEV: {comment relevant only for implementation not for documentation_
 
 # Category
 
-`/HCS Tools/{category path}`
+`Community Nodes > HCS-Tools > {category path}`
 
 # Ports
 
