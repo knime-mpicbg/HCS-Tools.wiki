@@ -1,6 +1,3 @@
-
-[[_TOC_]]
-
 # NOTE: Under active development
 
 * this template is not complete but should give an idea how to structure a node desription page
