@@ -40,6 +40,8 @@ _DEV: {comment relevant only for implementation not for documentation_
 # Open Questions / Issues
 
 * AJ: collection of ideas:
+  * do we want the option to add a unit (issue [#100](https://github.com/knime-mpicbg/HCS-Tools/issues/100))
+  * do we want to support scientific format? (issue [#101](https://github.com/knime-mpicbg/HCS-Tools/issues/101)) and if yes, do we want to limit to sortable results only (which is complicated and only possible in certain number ranges, depending on the output format)
   * do we want to allow multiple columns by providing settings for a single column but allow to add more than one? (like unit converter)
   * single column selection (string or numeric)
   * decimal places (limit - yes or no (default)
