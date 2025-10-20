@@ -6,12 +6,6 @@ list of KNIME nodes with new UI (2025-09): /Volumes/tds/software+tools/Knime/Dev
 
 _DEV: {comment relevant only for implementation not for documentation_
 
-# Development Notes
-
-* initial preference patterns should provide our barcode standards and named groups should contain standard names (e.g. (?<library plate number>...)
-* do we only want barcode patterns? what about CV7000 image name patterns? -> 'Extract Metadata' node?
-* should patterns be editable in the node?
-
 # Description
 
 {node description} 
@@ -45,5 +39,7 @@ _DEV: {comment relevant only for implementation not for documentation_
 
 # Open Questions / Issues
 
-* **{Question}**  
-  {description}
+* **AJ - collection of ideas**
+  * initial preference patterns should provide our barcode standards and named groups should contain standard names (e.g. (?<library plate number>...)
+  * do we only want barcode patterns? what about CV7000 image name patterns? -> 'Extract Metadata' node?
+  * should patterns be editable in the node?
