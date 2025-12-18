@@ -8,30 +8,56 @@ _DEV: {comment relevant only for implementation not for documentation_
 
 # Description
 
-{node description} 
+This node applies formatting rules to numbers. The input column may be numeric or String. Cell content which can be recognized as numbers will be formatted.
+
+Numbers can be formatted either with decimal notation or with scientific notation. To increase readability digit grouping can be applied. Additionally it's possible to set output width by adding leading characters and/or restricting the numbers of decimals.
+
+**Possible Outputs:**
+
+| **Input** | Output 1 | Ouput 2 | Output 3
+|------|-------|----|----|
+|0.5 | 001 | 00.50 € | +5.0E-1
+| 7.11 | 007 | 07.11 € | +7.1E+0
+| -99.9 | -100| -99.90 € | -1.0E+2
+
 
 # Icon
 
-![icon]({link to icon})
+![icon](https://github.com/knime-mpicbg/HCS-Tools/blob/hcstools_to_modern_ui/de.mpicbg.knime.hcs2.base/src/de/mpicbg/knime/hcs2/base/node/preproc/numberformatter/NumberFormatterIcon.png)
 
 # Category
 
-`Community Nodes > HCS-Tools > {category path}`
+`Community Nodes > HCS-Tools > Manipulation > Column > Convert & Replace`
 
 # Ports
 
-* **Input table:** {description of input table}
-* **Output table:** {description of output table}
+* **Input table:** The input table containing numeric values to format.
+* **Output table:** Input table with formatted numbers
+(either as an replacement of the input column or as additional column)
 
 # Options
 
-* **{Choice Option}:** {description of this option}
-  * **{Choice 1}:** {description of this option}
-  * (Default) **{Choice 2}:** {description of this option}
+* **Column to format:** Choose the column containing numbers to format.  
+_DEV: The first compatible column will be preselected (String / numeric)_
+* **Notation:** Numbers can be formatted either using decimal notation or scientific notation.
+  * (Default) **decimal:** Formatting with interger part, grouping separator, decimal separator and fractional part. E.g. 78,016.0078
+  * **scientific:** Formatting with coeffcient m and exponent n, with m times ten raised to the power of n. . E.g. 7.80160078E4
+* **Thousands Separator:** If selected, choose a separator character used for digit grouping. Otherwise, no digit grouping is applied  
+_DEV: Only available for decimal notation. Choose from full stop, comma (default), thin space and apostrophe._
+* **Exponent:** Select which notation should be used  
+_DEV: Only available for scientifc notation. Choose from 'E' (default), 'e', 'x10^' and '× 10' (with exponent s superscript)_
+* **Decimal Separator:** Select a character which should be used as decimal separator  
+_DEV: Choose from full stop (default), comma_
+* **Restrict number of decimal places:** If selected, numbers are rounded to a given number of decimals (choose 0 for represenation as whole number). Otherwise, numbers are formatted with full precision.
+* **Add leading characters:** If selected, leading characters will be added.
+* **Leading character:** Choose the leading character which should be used.  
+_DEV: Choose from zero, space and underscore_
+* **autoguess from domain values** If domain values are available, the number of leading characters can be set automatically (only for decimal notation)  
+_DEV: depending on minimum and maximum values, the number of leading characters is calculated
 
 ## Advanced
 
-* **{Enable advanced option}:** {description of this option}
+* **Column to format:** Choose the column containing numbers to format.
   * (Optional) **{Option}** {description of this option}
 
 # Execute
