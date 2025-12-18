@@ -1,11 +1,3 @@
-# Note: Currently under active development!
-
-* this template is not complete but should give an idea how to structure a node desription page
-* general note: we need to try to follow the design of KNIME nodes (naming conventions etc.)  
-list of KNIME nodes with new UI (2025-09): /Volumes/tds/software+tools/Knime/Development/development_material/AJ_dev/_temp_newUINodes.csv
-
-_DEV: {comment relevant only for implementation not for documentation_
-
 # Description
 
 This node applies formatting rules to numbers. The input column may be numeric or String. Cell content which can be recognized as numbers will be formatted.
@@ -52,16 +44,29 @@ _DEV: Choose from full stop (default), comma_
 * **Add leading characters:** If selected, leading characters will be added.
 * **Leading character:** Choose the leading character which should be used.  
 _DEV: Choose from zero, space and underscore_
-* **autoguess from domain values** If domain values are available, the number of leading characters can be set automatically (only for decimal notation)  
-_DEV: depending on minimum and maximum values, the number of leading characters is calculated
+* **Autoguess from domain values** If domain values are available, the number of leading characters can be set automatically (only for decimal notation)  
+_DEV: depending on minimum and maximum values, the number of leading characters is calculated_
+* **Number of leading characters** Sets a fixed number of digits left from the decimal separator. If the actual number requires less digits, leading characters are added. If the number requires more digits this setting is ignored.
+* **Add sign for positive numbers:** If selected, numbers >= 0 will get the selected sign character (also applies to positive exponents)
+_DEV: Choose from '+' (default) or space.
+* **Add unit:** If selected, a unit will be added.
+* **Location:** Choose if the unit should be placed as prefix or suffix
+  * **Before:** Unit as prefix
+  * (Default) **After:** Unit as suffix
 
 ## Advanced
 
-* **Column to format:** Choose the column containing numbers to format.
-  * (Optional) **{Option}** {description of this option}
+* **Output Mode:** Node output can either replace the input column or a new column is appended
+  * (Default) **Replace:** Replace the input columns with node output (column data type might change)
+  * **Append:** Append a new column with node output
+* **Output Column Name:** Name of the created output column. Only available if output mode is `Append`.
 
 # Execute
-* **Missing Value Handling:** {description}
+* **Missing Value Handling:** will result in missing values (no warning)
+* **Cell content does not represent a number:** will result in missing values (no warning)
+* **Special cell content**
+  * **+/- Infinity:** will result in +/-∞
+  * **NaN:** will stay NaN
 
 # Open Questions / Issues
 
@@ -73,19 +78,4 @@ _DEV: depending on minimum and maximum values, the number of leading characters 
     * node does not need to produce sortable strings only
     * we will add the scientific format
   * do we want to allow multiple columns by providing settings for a single column but allow to add more than one? (like unit converter)
-    * yes
-
-* necessary options
-  * single column selection (string or numeric)
-  * decimal places (limit - yes or no (default))
-  * decimal separator (dot or comma) / thousand separator (dot, comma, whitespace, single quotation mark) 
-    * default dot and comma!, default from system locale? (no, if this would be more practical, we could implement it later as default)
-    * should not be equal!
-  * leading character (yes / no)
-     * if yes, which one (underscore, whitespace or zero (default))
-     * if yes, choose number of leading characters, default set by domain values if available (min/max or nominal domain values)
-  * how to handle NaN and +-Infinity
-    * Infinity can be shown as +- Infinity character
-  * advanced settings
-    * append or replace (default)
-    * if append -> set new column name
+    * yes? no - node settings are rather complex for a single column
