@@ -40,6 +40,7 @@ _DEV: {comment relevant only for implementation not for documentation_
 # Open Questions / Issues
 
 * **AJ - collection of ideas**
-  * initial preference patterns should provide our barcode standards and named groups should contain standard names (e.g. (?<library plate number>...)
+  * initial preference patterns should provide our barcode standards and named groups should contain standard names (e.g. (?<libraryPlateNumber>... -> cannot used underscore or whitespace in group names!!!)
   * do we only want barcode patterns? what about CV7000 image name patterns? -> 'Extract Metadata' node?
+    * decision: 'Expand Metadata' node
   * should patterns be editable in the node?
